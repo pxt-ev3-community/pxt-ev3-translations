@@ -1,6 +1,6 @@
 {
   "brick.exitProgram|block": "остановка программы",
-  "brick.showMood|block": "показать настроение %mood=mood_image_picker",
+  "brick.showMood|block": "показать эмоцию %mood=mood_image_picker",
   "brick|block": "контроллер",
   "console.sendToScreen|block": "отправить консоль на экран",
   "console|block": "консоль",
