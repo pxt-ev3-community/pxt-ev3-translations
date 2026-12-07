@@ -2493,7 +2493,7 @@
   "super() call requires an explicit constructor in base class": "для вызова super() требуется явный конструктор в базовом классе",
   "switching to JavaScript...": "переключение на JavaScript…",
   "switching to Python...": "переключение на Python...",
-  "switching to blocks...": "Переключение на блоки…",
+  "switching to blocks...": "переключение на блоки…",
   "syncing...": "синхронизация...",
   "tagged templates": "шаблоны с тегом",
   "tan": "рыжевато-коричневый",
